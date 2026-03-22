@@ -114,9 +114,7 @@ form h1{
     border-radius: 10px;
 }
 
-.submit{
-   display: none;
-}
+
 
 /* MOBILE FIX */
 @media(max-width: 700px){
