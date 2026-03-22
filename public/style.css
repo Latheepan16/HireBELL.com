@@ -1,0 +1,126 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+nav{
+    background-color: rgb(232, 237, 255);
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    flex-wrap: wrap;
+}
+
+.ico{
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    padding: 5px;
+    border-radius: 10px;
+    margin-right: 10px;
+}
+
+/* RIGHT SIDE */
+.nav-right{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: auto;
+    flex-wrap: wrap;
+}
+
+.logsign{
+    display: flex;
+    gap: 10px;
+}
+
+/* LINKS */
+a{
+    text-decoration: none;
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    color: white;
+    border-radius: 999px;
+    padding: 10px;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+a:hover{
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+/* FORM */
+form{
+    background: linear-gradient(135deg, #ff0000, #ff8080);
+    padding: 20px;
+    width: 600px;
+    height: auto;
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% , -50%);
+
+    border-radius: 20px;
+}
+
+/* INPUTS */
+input, select{
+    font-size: 20px;
+    width: 80%;
+    padding: 15px;
+    border-radius: 999px;
+    border: none;
+    margin: 10px;
+}
+
+/* BUTTON */
+button{
+    background: linear-gradient(135deg, #007BFF, #00C6FF);
+    color: white;
+    border-radius: 999px;
+    padding: 10px 20px;
+    margin: 10px;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover{
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+form h1{
+    margin: 20px;
+}
+
+/* CARDS */
+.card{
+    background: linear-gradient(#007BFF , #00C6FF);
+    padding: 15px;
+    border-radius: 10px;
+    margin: 15px;
+    display: inline-block;
+    color: white;
+}
+
+.card video{
+    margin-top: 10px;
+    border-radius: 10px;
+}
+
+.submit{
+   display: none;
+}
+
+/* MOBILE FIX */
+@media(max-width: 700px){
+    form{
+        max-width: 400px;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HireBell</title>
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <nav>
+        <h1 class="ico"><i class="fa-solid fa-bell"></i></h1>
+    <h1>HireBELL</h1>
+
+    <div class="nav-right">
+        <% if (user) { %>
+            <span>Welcome, <%= user.username %> 👋</span>
+            <a href="/logout">Logout</a>
+        <% } else { %>
+            <div class="logsign">
+            <a href="/login">Login</a>
+            <a href="/register">signup</a>
+            </div>
+        <% } %>
+    </div>
+
+    
+
+
+</nav>
+
+<% if (professionals && professionals.length > 0) { %>
+
+    <% professionals.forEach(pro => { %>
+        <div class="card">
+            <center>
+            <h2><%= pro.name %></h2>
+            
+
+            <video width="300" controls>
+                <source src="/uploads/<%= pro.video %>" type="video/mp4">
+            </video>
+            <h1><%= pro.name %></h1>
+
+            <p>Skill: <%= pro.skill %></p>
+
+            <br><br>
+
+            <a href="https://wa.me/<%= pro.phone %>?text=(From%20HireBell)%20Hi%20I%20want%20to%20hire%20you">
+                <button>Chat / Hire</button>
+            </a>
+        </center>
+        </div>
+    <% }) %>
+
+<% } else { %>
+    <center>
+    <h1>No professionals yet</h1>
+    </center>
+<% } %>
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>

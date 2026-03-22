@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Create Profile</title>
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+
+
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+    <h1>Create Your Profile</h1>
+    <input type="text" name="name" placeholder="Name" required><br><br>
+    <input type="text" name="skill" placeholder="Skill" required><br><br>
+    <input type="text" name="phone" placeholder="Phone (with country code)" required><br><br>
+    
+    <input type="file" name="video" required class="submit"><br><br>
+    
+    <button type="submit">Submit</button>
+    <button onclick="click()">🢁 Upload Your Skill Video</button>
+    <a href="/">Go Home</a>
+</form>
+
+
+
+</body>
+<script>
+function openFile(){
+    document.querySelector('.submit').click();
+}
+</script>
+</html>
